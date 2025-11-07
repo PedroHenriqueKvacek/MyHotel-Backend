@@ -1,0 +1,118 @@
+[
+    {
+        "name": "Quarto Standard",
+        "price": 120.00,
+        "available": true,
+        "description": "Um quarto standard aconchegante com cama de casal, perfeito para estadias curtas e viagens de negócios.",
+        "comodidades": [
+            "Cama de casal",
+            "Banheiro privativo",
+            "Wi-Fi gratuito"
+        ],
+        "category": "Standard"
+    },
+    {
+        "name": "Quarto Deluxe",
+        "price": 180.00,
+        "available": true,
+        "description": "Quarto deluxe espaçoso com cama king-size, varanda e uma bela vista da cidade.",
+        "comodidades": [
+            "Cama king-size",
+            "Varanda com vista para a cidade",
+            "Smart TV",
+            "Frigobar"
+        ],
+        "category": "Deluxe"
+    },
+    {
+        "name": "Quarto Executivo",
+        "price": 200.00,
+        "available": true,
+        "description": "Projetado para profissionais, com mesa de trabalho, internet de alta velocidade e decoração moderna.",
+        "comodidades": [
+            "Mesa de trabalho",
+            "Wi-Fi de alta velocidade",
+            "Ar-condicionado",
+            "Máquina de café"
+        ],
+        "category": "Executivo"
+    },
+    {
+        "name": "Quarto Família",
+        "price": 220.00,
+        "available": true,
+        "description": "Perfeito para famílias, com duas camas de casal e espaço extra para maior conforto.",
+        "comodidades": [
+            "Duas camas de casal",
+            "Ambiente espaçoso",
+            "TV de tela plana",
+            "Banheiro privativo"
+        ],
+        "category": "Família"
+    },
+    {
+        "name": "Suíte Júnior",
+        "price": 250.00,
+        "available": true,
+        "description": "Uma suíte júnior elegante com área de estar separada e comodidades premium.",
+        "comodidades": [
+            "Cama king-size",
+            "Área de estar",
+            "Frigobar",
+            "Kit de banho premium"
+        ],
+        "category": "Suíte"
+    },
+    {
+        "name": "Suíte Presidencial",
+        "price": 500.00,
+        "available": false,
+        "description": "A suíte mais luxuosa do hotel, com jacuzzi privativa, sala de estar e serviços exclusivos.",
+        "comodidades": [
+            "Cama king-size",
+            "Jacuzzi privativa",
+            "Sala de estar",
+            "Serviço de quarto 24h"
+        ],
+        "category": "Suíte"
+    },
+    {
+        "name": "Quarto Single",
+        "price": 90.00,
+        "available": true,
+        "description": "Compacto e prático, ideal para viajantes solo que buscam conforto e economia.",
+        "comodidades": [
+            "Cama de solteiro",
+            "Mesa de trabalho",
+            "Banheiro privativo",
+            "Wi-Fi gratuito"
+        ],
+        "category": "Standard"
+    },
+    {
+        "name": "Quarto Twin",
+        "price": 150.00,
+        "available": true,
+        "description": "Quarto confortável com duas camas de solteiro, perfeito para amigos ou colegas de viagem.",
+        "comodidades": [
+            "Duas camas de solteiro",
+            "Banheiro privativo",
+            "Ar-condicionado",
+            "TV de tela plana"
+        ],
+        "category": "Standard"
+    },
+    {
+        "name": "Cobertura Luxo",
+        "price": 650.00,
+        "available": true,
+        "description": "Uma cobertura exclusiva com vista panorâmica, terraço privativo e experiência de luxo incomparável.",
+        "comodidades": [
+            "Terraço privativo",
+            "Vista panorâmica",
+            "Mobília de luxo",
+            "Mordomo particular"
+        ],
+        "category": "Cobertura"
+    }
+]
